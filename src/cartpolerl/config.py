@@ -99,8 +99,9 @@ class TaskConfig:
     # max_steps: int | None = 1000           # cap on episode length
     max_time: float | None = 5 # seconds
     num_episodes: int = 10000
-    start_angle_2sigma: float = 1    # reset() samples upright from this as a 2sigma normal distribution
-    start_mean_theta_deg: float = 180 #180
+    # start_angle_2sigma: float = 1    # reset() samples upright from this as a 2sigma normal distribution
+    # start_mean_theta_deg: float = 180 #180
+    start_angle_jitter_deg: int = 1
 
 @dataclass(frozen=True)
 class Config:
